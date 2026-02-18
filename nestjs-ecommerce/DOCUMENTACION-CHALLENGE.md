@@ -267,14 +267,14 @@ ecommerce-frontend/
 
 | Servicio | URL |
 |----------|-----|
-| Backend | `pendiente deploy` |
-| Frontend | `pendiente deploy` |
+| Backend | https://illustrious-curiosity-production-564d.up.railway.app |
+| Frontend | https://challenge-tecnosoftware.up.railway.app |
 
 ---
 
 ## 8. REPOSITORIO
 
-**GitHub:** `pendiente publicar`
+**GitHub:** https://github.com/AndresDP25/challenge-tecnosoftware
 
 ---
 
@@ -305,4 +305,4 @@ Si cantidad < 10, en la terminal del backend aparece:
 
 ---
 
-**Última actualización:** 17 Febrero 2026
+**Última actualización:** 18 Febrero 2026
